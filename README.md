@@ -1,41 +1,38 @@
+# Hi, I'm Fady Ezzat 👋
 
+**Full-Stack Software Engineer** with 4 years of experience building production SaaS platforms, e-commerce solutions, and AI-integrated web applications for clients in Egypt and the GCC.
 
-<img width="250" align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif">
+> **Note on my GitHub activity:** Most of my 2025–2026 commercial work was built inside private company and client repositories (proprietary code), so my public contribution graph only reflects personal and open-source projects. You can explore live production products and case studies below or on my [Portfolio](https://fady-ezzat.vercel.app/).
 
-<h3 align="center">
-  Welcome to Fady Ezzat's profile!
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
+---
 
-<!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
-<p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Software%20developer;Always%20learning%20new%20things&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22"></a>
-</p> 
+### 🚀 Production Work & Experience
 
-- 👋 Hi, I’m Fady Ezzat Garras.
-- 👨‍💻As a College of Education, Department of Information Technology graduate,
--  I constantly learn and explore new techniques to improve my programming skills.
-- 👀 I am interested in learning more software and solving problems.
-- 🌱 I’m currently learning OOP, data structure, and algorithms.
+- **Full-Stack Software Engineer at Opex** *(Dec 2025 – Present · Remote, Saudi Arabia · Private Repos)*
+  - Built and shipped **[Opex Loyalty](https://useopex.com)** and **[Opex Engagement (Wahhed)](https://engagement.useopex.com)**.
+  - Designed separate integration layers for **Salla, Zid, Shopify, and Odoo POS** so platform-specific data models never forced core database changes.
+  - Integrated **WhatsApp Business API**, webhooks, and the **OpenAI API** into production workflows.
+- **Freelance Full-Stack & E-Commerce Developer** *(Dec 2022 – Nov 2025 · Private Client Repos)*
+  - Delivered custom **Salla** and **Zid** e-commerce themes, a multi-vendor WooCommerce marketplace, and full-stack web apps on Mostaql and Khamsat.
+- **CyberLearn AI** *(Solo Full-Stack Project)*
+  - Built an AI-powered learning platform with a **Laravel** backend and **React** frontend.
+- **Part-Time External Instructor at ITI & NTI**
+  - Teaching web development and freelancing practices.
 
+---
 
+### 🛠️ Tech Stack
 
-### Connect with Me :
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Angular, Tailwind CSS, shadcn/ui, RxJS
+- **Backend:** Node.js, NestJS, Express.js, PHP, Laravel, REST APIs, Socket.IO, Firebase, JWT/OAuth
+- **Databases:** MySQL, MongoDB, SQL
+- **E-Commerce & Integrations:** Salla, Zid, Shopify, WooCommerce, WhatsApp Business API, Stripe, OpenAI API
+- **Tools:** Git, Linux, Vercel
 
-<a href="https://www.linkedin.com/in/fady-ezzat-3491981ab/" target="_blank"><img src="https://img.shields.io/badge/-Fady%20Ezzat-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white"/></a>
-<a href="https://mail.google.com/mail/u/0/#inbox" target="_blank"><img src="https://img.shields.io/badge/-Fady%20Ezzat-0077B5?style=for-the-badge&logo=Gmail&logoColor=white"/></a>
+---
 
+### 📫 Connect with Me
 
-### 🛠 &nbsp;Tech Stack
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![Python](https://img.shields.io/badge/-Python%20-05122A?style=flat&logo=python)&nbsp;
-
-
-
-</a>
+- 🌐 **Portfolio:** [fady-ezzat.vercel.app](https://fady-ezzat.vercel.app/)
+- 💼 **LinkedIn:** [linkedin.com/in/fady-ezzat-garras](https://www.linkedin.com/in/fady-ezzat-garras/)
+- 📧 **Email:** fadyezzat321@gmail.com
