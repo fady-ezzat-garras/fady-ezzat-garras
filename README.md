@@ -9,9 +9,18 @@
 ### 🚀 Production Work & Experience
 
 - **Full-Stack Software Engineer · Opex · Full-time contract · Dec 2025 – Present** *(Remote, Saudi Arabia · Private Repos)*
-  - Built and shipped **[Opex Loyalty](https://useopex.com)** and **[Opex Engagement (Wahhed)](https://engagement.useopex.com)**.
-  - Designed separate integration layers for **Salla, Zid, Shopify, and Odoo POS** so platform-specific data models never forced core database changes.
-  - Integrated **WhatsApp Business API**, webhooks, and the **OpenAI API** into production workflows.
+  - **[Opex Loyalty](https://useopex.com)** — Bilingual Arabic/English loyalty SaaS that helps online merchants turn first-time buyers into repeat customers.
+    - Integrations with **Salla, Zid, Shopify (beta), and Odoo POS** via a separate integration layer per platform, syncing orders and customers without changing the core database.
+    - Points, cashback, and tiers engine with cart redemption and product-level rules, helping merchants encourage repeat purchases while controlling reward costs.
+    - Retention automations for abandoned carts, win-back, churn recovery, and points-expiry reminders over **email, SMS, and WhatsApp**, helping recover sales and bring customers back.
+    - Referrals, review and social-follow rewards, and games (spin the wheel, memory cards, mystery boxes), giving merchants extra ways to acquire customers and raise engagement.
+    - Customer segments, a branded storefront widget, and revenue/redemption reports with team permissions, so merchants can target offers and run loyalty under their own brand.
+  - **[Opex Engagement / Wahhed](https://engagement.useopex.com)** — Bilingual workspace that unifies merchant support, campaigns, and social media in one place.
+    - Unified inbox across **WhatsApp, Instagram, Messenger, Telegram, TikTok, and X**, so teams reply from one screen instead of switching apps.
+    - WhatsApp chatbot with branching menus, order tracking, and human handoff, letting customers resolve common requests and reach an agent when needed.
+    - AI replies from each merchant's knowledge base, plus an AI chat widget on Salla and Zid storefronts, answering customers with the store's own information.
+    - Visual workflows with event, webhook, and schedule triggers, plus WhatsApp campaigns and recovery automations, reducing manual follow-up for merchant teams.
+    - Social publishing and scheduling, role-based team permissions, and analytics for response times and engagement, giving managers control and visibility into performance.
 - **Freelance Full-Stack & E-Commerce Developer** *(Dec 2022 – Nov 2025 · Private Client Repos)*
   - Delivered custom **Salla** and **Zid** e-commerce themes, a multi-vendor WooCommerce marketplace, and full-stack web apps on Mostaql and Khamsat.
 - **CyberLearn AI** *(Solo Full-Stack Project)*
