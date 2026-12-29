@@ -8,7 +8,7 @@
 
 ### 🚀 Production Work & Experience
 
-- **Full-Stack Software Engineer at Opex** *(Dec 2025 – Present · Remote, Saudi Arabia · Private Repos)*
+- **Full-Stack Software Engineer · Opex · Full-time contract · Dec 2025 – Present** *(Remote, Saudi Arabia · Private Repos)*
   - Built and shipped **[Opex Loyalty](https://useopex.com)** and **[Opex Engagement (Wahhed)](https://engagement.useopex.com)**.
   - Designed separate integration layers for **Salla, Zid, Shopify, and Odoo POS** so platform-specific data models never forced core database changes.
   - Integrated **WhatsApp Business API**, webhooks, and the **OpenAI API** into production workflows.
@@ -16,8 +16,8 @@
   - Delivered custom **Salla** and **Zid** e-commerce themes, a multi-vendor WooCommerce marketplace, and full-stack web apps on Mostaql and Khamsat.
 - **CyberLearn AI** *(Solo Full-Stack Project)*
   - Built an AI-powered learning platform with a **Laravel** backend and **React** frontend.
-- **Part-Time External Instructor at ITI & NTI**
-  - Teaching web development and freelancing practices.
+- **Freelancing Instructor · ITI & NTI**
+  - Teaching freelancing: building freelance profiles, writing proposals, pricing, negotiation, and client communication.
 
 ---
 
