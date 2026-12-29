@@ -21,6 +21,7 @@
     - AI replies from each merchant's knowledge base, plus an AI chat widget on Salla and Zid storefronts, answering customers with the store's own information.
     - Visual workflows with event, webhook, and schedule triggers, plus WhatsApp campaigns and recovery automations, reducing manual follow-up for merchant teams.
     - Social publishing and scheduling, role-based team permissions, and analytics for response times and engagement, giving managers control and visibility into performance.
+  - **Tech:** WhatsApp Business API, webhooks, and the OpenAI API integrated into production workflows.
 - **Freelance Full-Stack & E-Commerce Developer** *(Dec 2022 – Nov 2025 · Private Client Repos)*
   - Delivered custom **Salla** and **Zid** e-commerce themes, a multi-vendor WooCommerce marketplace, and full-stack web apps on Mostaql and Khamsat.
 - **CyberLearn AI** *(Solo Full-Stack Project)*
