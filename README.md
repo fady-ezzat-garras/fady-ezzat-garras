@@ -1,6 +1,6 @@
 # Hi, I'm Fady Ezzat 👋
 
-**Full-Stack Software Engineer** with 4 years of experience building production SaaS platforms, e-commerce solutions, and AI-integrated web applications for clients in Egypt and the GCC.
+**Full-Stack Software Engineer** with 3+ years of experience building production SaaS platforms, e-commerce solutions, and AI-integrated web applications for clients in Egypt and the GCC.
 
 > **Note on my GitHub activity:** Most of my 2025–2026 commercial work was built inside private company and client repositories (proprietary code), so my public contribution graph only reflects personal and open-source projects. You can explore live production products and case studies below or on my [Portfolio](https://fady-ezzat.vercel.app/).
 
